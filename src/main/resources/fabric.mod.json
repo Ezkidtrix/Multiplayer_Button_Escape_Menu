@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "multiplayer_button",
   "version": "${version}",
-  "name": "Escape Multiplayer Button",
-  "description": "",
-  "authors": [],
+  "name": "Multiplayer Button",
+  "description": "Adds a Multiplayer Button to the Escape Pause Menu (Coded partly with AI)",
+  "authors": ["Ezkidtrix"],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/multiplayer_button/icon.png",
+  "icon": "assets/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
@@ -18,8 +18,9 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=${loader_version}",
-    "fabric": "*",
-    "minecraft": "${minecraft_version}"
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.3",
+    "java": ">=21",
+    "fabric-api": "*"
   }
 }
