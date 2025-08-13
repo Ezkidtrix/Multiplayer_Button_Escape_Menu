@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "multiplayer_button",
+  "version": "${version}",
+  "name": "Escape Multiplayer Button",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/multiplayer_button/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.ezkidtrix.client.multiplayer_buttonClient"
+    ],
+    "main": [
+      "net.ezkidtrix.multiplayer_button"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
