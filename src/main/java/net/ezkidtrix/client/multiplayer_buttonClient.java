@@ -30,7 +30,8 @@ public class multiplayer_buttonClient implements ClientModInitializer {
                 }
 
                 int y = maxBottom >= 0 ? maxBottom + 4 : screen.height / 4;
-                int x = screen.width / 2 - 50;
+                int x = buttons.get(1).getWidth();
+
                 ButtonWidget mpButton = ButtonWidget.builder(Text.translatable("menu.multiplayer"), btn -> {
                     openedFromPause = true;
                     client.setScreen(new MultiplayerScreen(screen));
